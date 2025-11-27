@@ -1,0 +1,143 @@
+.log{
+    /* background-color: red; */
+    background-image: linear-gradient(90deg, rgb(45, 45, 46), rgb(167, 127, 247));
+    display: flex;
+    align-content: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: Georgia, 'Times New Roman', Times, serif;   
+   
+   
+}
+.log-page{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 70%;
+    height: 70vh;
+    
+    /* gap: 10px; */
+    background-image: linear-gradient(90deg,rgb(167, 127, 247), rgb(45, 45, 46));
+    border-radius: 20px;
+   
+    
+    
+}
+.log-info{
+    border-radius: 30px 0 0 30px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-inline: 10px;
+    padding-bottom: 20px;
+    color: aliceblue;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.log-img{
+   border: 1px solid black;
+   border-radius: 0 30px 30px 0;
+   display: flex;
+   flex-direction: column;
+   flex: 2;
+   align-items: center;
+   justify-content: center;
+   color: whitesmoke;
+
+}
+.user-input{
+    border-radius: 10px;
+    width: 50%;
+    outline: none;
+    border: 1px solid rgb(167, 127, 247);
+    padding: 6px;
+    box-shadow: 10px 32px 0 10px  whitesmokepx 10px white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: 18px;
+}
+.log-btn{
+    border-radius: 10px;
+    width: 20%;
+    padding: 6px;
+    box-shadow: 2px 0 10px  whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: 18px;
+    background-color: rgb(167, 127, 247);
+    color: white;
+    font-weight: 800;
+}
+.log-btn:hover{
+    background-color: rgb(190, 172, 226);
+    color: gray;
+}
+.sign-btn{
+    border-radius: 10px;
+    width: 20%;
+    padding: 6px;
+    box-shadow: 2px 0 10px  whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: 18px;
+    height:fit-content;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: 18px;
+    background-color: rgb(167, 127, 247);
+    color: white;
+    font-weight: 800;
+}
+.sign-btn:hover{
+    background-color: rgb(190, 172, 226);
+    color: gray;
+}
+.sign-page{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column-reverse;
+    width: 70%;
+    
+    /* gap: 10px; */
+    /* background-image: linear-gradient(90deg,rgb(167, 127, 247), rgb(45, 45, 46),rgb(210, 191, 248)); */
+    border-radius: 20px;
+    background-color: white;
+}
+.sign-info{
+    border-radius: 30px 0 0 30px;
+    /* background-color: rgb(53, 51, 51); */
+    display: flex;
+    flex-direction: column;
+    flex: 4;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-inline: 10px;
+    padding-bottom: 20px;
+    color: aliceblue;
+}
+.fog-password{
+color:rgb(167, 127, 247) ;
+font-weight: bold;
+    /* display: flex;
+    justify-content: flex-start; */
+}
+.fog-password:hover{
+    color: rgb(119, 55, 247);
+    
+}
+.user-name-input{
+    border-radius: 10px;
+    width: 70%;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

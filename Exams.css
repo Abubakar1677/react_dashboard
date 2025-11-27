@@ -1,0 +1,56 @@
+.exam-table{
+    border-collapse:separate;
+    border-spacing: 20px;
+    border:1px solid #ccbcfc;
+    border-radius: 15px;
+    box-shadow: 2px 0 10px  whitesmoke;
+    font-weight: 500;
+    width:75%;
+    margin-left: 35%;
+    font-size: 18px;
+    color: rgb(80, 71, 71);
+  }
+.exam-table tr{
+    height: fit-content;
+    border:1px solid #ccbcfc;
+    border-bottom: 2px solid gray;
+    text-align: center;
+    height: 6vh;
+
+
+}
+
+
+
+td:nth-child(5)  {
+    background-color: aqua;
+    font-size: larger;
+    width: 70px;
+    border-radius: 10px;
+    background-color: #ccbcfc;
+    color: white;
+    font-weight: bold;
+    max-height: 5vh;
+
+}
+.prev-exam-cont{
+    background-color: rgb(202, 198, 198);
+    margin-left: 35%;
+    height: 5vh;
+    justify-content: space-around;
+    display: flex;
+    padding: 7px;
+    margin-bottom: 10px;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 40px;
+    box-shadow: 2px 0 5px rgb(170, 169, 169) ;
+    transition: transform 0.3s ease;
+    color: whitesmoke;
+}
+.prev-exam-cont:hover{
+    transform: scale(1.008);
+    background-color: rgb(148, 147, 147);
+
+
+}
